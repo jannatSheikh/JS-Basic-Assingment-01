@@ -1,0 +1,51 @@
+
+
+*{
+    margin: 0;
+    padding: 0;
+     font-family: "Rowdies", sans-serif;
+    font-weight: 300;
+    font-style: normal;
+}
+
+body{
+    background-color: #151f0e;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.Tasks_Box{
+    margin-top: 150px;
+    background-color: #fff;
+    padding: 40px;
+    border: 2px solid black;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 4px 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+h1 {
+  margin-bottom: 20px;
+  color: #333;
+}
+
+button {
+    display: block;
+    width: 100%;
+    background-color: #151f0e;
+    color: rgb(250, 248, 248);
+    padding: 15px 20px;
+    margin: 10px 0;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+button:hover{
+    background-color: #515a4d;
+    color: black;
+}
